@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  overflow: hidden; /* 隐藏滚动条，防止图片溢出导致页面抖动 */
+  background-color: #f0daeb; 
+  cursor: crosshair; /* 配合黑客低保真美学，使用十字准星光标 */
+}
+
+/* 赋予所有生成的图片绝对定位，让它们能无视规则互相重叠 */
+.collage-item {
+  position: absolute;
+  pointer-events: none; /* 让鼠标穿透图片，避免影响后续的鼠标交互 */
+  transform: translate(-50%, -50%); /* 确保图片中心对准鼠标位置 */
+}
